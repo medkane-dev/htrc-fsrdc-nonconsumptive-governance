@@ -1,0 +1,11 @@
+id,nist_dimension,htrc_mechanism,fsrdc_mechanism
+1,Inventory & Mapping,Bibliographic catalog + EF schemas,Agency microdata crosswalks
+2,Business Environment,Academic library consortium,Federal statistical system
+3,Risk Assessment,Text reconstruction / copyright substitution,Individual / firm re-identification
+4,Governance Policies,Fair Use (Authors Guild v. HathiTrust),Statutory Title 13 / Title 26
+5,Risk Management Strategy,Non-consumptive abstraction,Physical/virtual enclave + formal privacy
+6,Data Processing Management,Pre-computed EF JSON + Data Capsules,Air-gapped enclave compute
+7,Disassociated Processing,Page-level token decoupling,De-identified PIK linkage
+8,Access Control,Open EF + institutional Capsule review,Special Sworn Status (SSS) clearance
+9,Awareness & Training,Non-consumptive policy attestation,Annual statutory confidentiality training
+10,Output Disclosure Review,Capsule export review,Disclosure Review Board (DRB) suppression
